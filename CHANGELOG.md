@@ -13,8 +13,8 @@
 ### 新增
 
 - 仓库初始化：README、index、myst 配置与许可
-- 加工课程云案例：qtcloud/qtcloud-course.md 补入 4 条反馈与 4 条用户故事
-- 新增 qtcloud/qtcloud-course.json 课程云种子数据（4 条反馈与 4 条用户故事）
+- 加工课程云案例：qtcloud/qtcloud-course.md 补入 18 条原始反馈与 4 条用户故事
+- 新增 qtcloud/qtcloud-course.json 课程云种子数据（18 条原始反馈与 4 条用户故事）
 
 ### 移除
 
