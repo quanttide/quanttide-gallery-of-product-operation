@@ -13,3 +13,5 @@
 ### 新增
 
 - 仓库初始化：README、index、myst 配置与许可
+- 新增 stories/qtcloud-course.json「上线一门新课前的体系诊断」用户故事（含验收与故事地图位置）
+- 新增 feedbacks/qtcloud-course.json 原始反馈（只有 content 的 message 模型）
