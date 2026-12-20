@@ -10,6 +10,16 @@
 
 ## [Unreleased]
 
+### 新增
+
+- 量潮云案例：qtcloud/index.md，4 条反馈与 2 条用户故事
+- 编程云案例：qtcloud/qtcloud-code.md，1 条反馈与 2 条用户故事
+- 众包云案例：qtcloud/qtcloud-crowd.md，2 条反馈与 3 条用户故事
+- 运营云案例：qtcloud/qtcloud-operation.md，2 条反馈与 3 条用户故事
+- 办公云案例：qtcloud/qtcloud-work.md，5 条反馈与 6 条用户故事
+- 课堂案例：qtclass/index.md，3 条反馈与 3 条用户故事
+- 以上各案例均附同名 .json 种子数据，供系统导入
+
 ## [0.1.0] - 2026-12-20
 
 ### 新增
