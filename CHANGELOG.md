@@ -10,12 +10,10 @@
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-20
+
 ### 新增
 
-- 仓库初始化：README、index、myst 配置与许可
-- 加工课程云案例：qtcloud/qtcloud-course.md 补入 7 条反馈与 4 条用户故事
-- 新增 qtcloud/qtcloud-course.json 课程云种子数据（7 条反馈与 4 条用户故事）
-
-### 移除
-
-- 移除 stories/qtcloud-course.json 与 feedbacks/qtcloud-course.json，案例内容改由其他仓库承载
+- 初始化案例集：README、index、myst 配置与许可
+- 课程云案例：qtcloud/qtcloud-course.md，收录 7 条反馈与 4 条用户故事
+- 课程云种子数据：qtcloud/qtcloud-course.json，供系统导入
