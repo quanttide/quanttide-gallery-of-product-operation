@@ -62,5 +62,17 @@
         }
       ]
     }
+  ],
+  "relations": [
+    {
+      "id": "cc5ded00-203c-4512-af70-e4ed7ba7a7e7",
+      "feedback_id": "552273e9-8f81-4e4e-b6c6-40449d77e100",
+      "story_id": "9a04711e-8278-40ca-9821-cf7b31dc106b"
+    },
+    {
+      "id": "6a117f56-c71b-4c57-b6b3-af500be8f0d8",
+      "feedback_id": "552273e9-8f81-4e4e-b6c6-40449d77e100",
+      "story_id": "12be398b-30af-4aa6-a5b6-32dafcf22572"
+    }
   ]
 }

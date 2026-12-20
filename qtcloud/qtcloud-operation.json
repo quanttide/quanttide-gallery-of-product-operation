@@ -90,5 +90,22 @@
         }
       ]
     }
+  ],
+  "relations": [
+    {
+      "id": "f37d2659-f338-4e3f-9cfd-1d8f39191d5d",
+      "feedback_id": "df9bcd56-f354-4615-812e-60c494c88c43",
+      "story_id": "75dd638b-4cc7-489f-b7bf-bb99269665e8"
+    },
+    {
+      "id": "135fc77b-796c-41ad-a044-5ab5e65fa74f",
+      "feedback_id": "ee715017-d452-4776-beec-638925c39318",
+      "story_id": "04c960e3-139b-4b2e-94f8-64400e8af016"
+    },
+    {
+      "id": "51fada84-1550-47ff-b9ab-45b7629ea030",
+      "feedback_id": "ee715017-d452-4776-beec-638925c39318",
+      "story_id": "1c9799de-0c60-4ae3-9f2e-fab537c82d73"
+    }
   ]
 }

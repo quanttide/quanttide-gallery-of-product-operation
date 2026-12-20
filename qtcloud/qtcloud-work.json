@@ -184,5 +184,37 @@
         }
       ]
     }
+  ],
+  "relations": [
+    {
+      "id": "aff65078-18e2-447b-aa72-da1feb28f867",
+      "feedback_id": "4d79ca89-8bc9-4ea4-9081-320f40ce6c0f",
+      "story_id": "88cb2ad5-d055-48fd-8737-05ab985ad29d"
+    },
+    {
+      "id": "1d638c10-d84d-493a-84d2-4ebcfbd3fe9e",
+      "feedback_id": "2e9ef3b5-dbd7-402a-9575-57dc4dffd950",
+      "story_id": "d96f213a-9561-4696-9132-edc2a25687a4"
+    },
+    {
+      "id": "c365553b-7b53-4531-bb67-b2c4ca06a0e0",
+      "feedback_id": "36d3f0fe-39d9-434a-8a97-c408e2a92e49",
+      "story_id": "a0629213-bb03-4a86-b113-83d4088d594c"
+    },
+    {
+      "id": "fb562053-d0a8-4468-bd9a-24382f8f0dc1",
+      "feedback_id": "36d3f0fe-39d9-434a-8a97-c408e2a92e49",
+      "story_id": "481363a4-0de7-4dd9-b2e8-704e20c6abe1"
+    },
+    {
+      "id": "cdcacb4d-415b-4a26-a822-2f9d3c02c180",
+      "feedback_id": "49c23e44-70d8-40ec-a948-f973982ee559",
+      "story_id": "fab2579e-f190-4096-bbca-5c77941406f0"
+    },
+    {
+      "id": "d0b32ef2-5de9-4484-9fd4-c967b0c67fa2",
+      "feedback_id": "75c9903c-6b95-4b0c-bb5b-7e49b7ec3624",
+      "story_id": "037a2475-0151-49d6-b9f4-cd60522eb5e3"
+    }
   ]
 }

@@ -87,5 +87,22 @@
         }
       ]
     }
+  ],
+  "relations": [
+    {
+      "id": "dcfd6e97-c95c-4caa-9d5a-3ef4fde50b97",
+      "feedback_id": "e1c56a4b-fc3c-4cae-80d2-f459ef0c2744",
+      "story_id": "6e4b84e5-7def-4b8f-be26-bd0eebac7340"
+    },
+    {
+      "id": "228047b2-a018-47a4-955e-76cc71fa12b9",
+      "feedback_id": "e1c56a4b-fc3c-4cae-80d2-f459ef0c2744",
+      "story_id": "1bf64cd2-0953-4bc8-94cd-864fa53e9ff8"
+    },
+    {
+      "id": "3fa2f828-0454-4c79-ba09-a66ff23ab6da",
+      "feedback_id": "a1e81dc7-4336-4dcc-a748-8b72788e28f1",
+      "story_id": "f4960f30-04ac-4730-909a-eb1c407434a0"
+    }
   ]
 }
